@@ -1,0 +1,10 @@
+body {
+  background: linear-gradient(135deg, #111827, #1e293b);
+  color: #e2e8f0;
+  font-family: 'Inter', sans-serif;
+}
+.feedback {
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: center;
+}
